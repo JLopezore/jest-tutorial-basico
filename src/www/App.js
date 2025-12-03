@@ -1,6 +1,7 @@
 import React, { Component } from 'react'
 import logos from './logos.svg'
 import './App.css'
+import RegistrationForm from './RegistrationForm';
 
 class App extends Component {
   state = {
